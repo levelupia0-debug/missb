@@ -52,5 +52,14 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
+      <!-- LevelUp "I want this site": floating button opening the offer page on levelup-ecosystem.com. No price or offer text lives on the demo itself. -->
+    <style>
+      .lu-want{position:fixed;left:1rem;bottom:1rem;z-index:2147483000;display:inline-flex;align-items:center;gap:.5rem;height:2.75rem;padding:0 1.1rem;border-radius:999px;background:#0b0b0c;color:#fff;font:600 .875rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.14);transition:transform .2s ease,box-shadow .2s ease}
+      .lu-want:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+      .lu-want:focus-visible{outline:2px solid #fff;outline-offset:3px}
+      .lu-want__dot{width:.5rem;height:.5rem;border-radius:999px;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+      @media print{.lu-want{display:none}}
+    </style>
+    <a href="https://levelup-ecosystem.com/rent/missbeauty?utm_source=missbeauty&amp;utm_medium=referral&amp;utm_campaign=want_this_site" target="_blank" rel="noopener" class="lu-want" data-lu-want aria-label="I want this site (opens in a new tab)"><span class="lu-want__dot" aria-hidden="true"></span>I want this site</a>
   </body>
 </html>
